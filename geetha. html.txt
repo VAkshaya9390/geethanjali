@@ -19,8 +19,6 @@ padding:20px;
 <body>
 <form>
 <h2>registration form</h2>
-<label for="name">fullname:</label><br>
-<input type="text"id="name"name="name"required><br><br>
 <label for="email">email:</label><br>
 <input type="email"id="email"name="email"><br><br>
 <label for="password">password:</label><br>
